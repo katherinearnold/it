@@ -9,7 +9,7 @@
 
 main:
   - title: "Ricerca"
-    url: /ricerca/
+    url: /research/
     
   - title: "Curriculum"
     url: /cv/
