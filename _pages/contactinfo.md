@@ -7,7 +7,7 @@ author_profile: true
 
 Puoi contattarmi qui:
 
-- Email: karnol03[æt]student[dɑt]ubc[dɑt]ca
+- Email: karnol03[chiocciola]student[punto]ubc[punto]ca
 
 Non esitare a farti sentire!
 
