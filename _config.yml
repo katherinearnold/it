@@ -6,17 +6,18 @@
 # `jekyll serve -l -H localhost`. If you change this file, please restart the 
 # server process.
 
+
 # Basic Site Settings
 locale                   : "it"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Katherine Arnold"
 title_separator          : "-"
 name                     : &name "Katherine Arnold"
-description              : &description "Portfolio accademico di Your Name"  
-url: "https://katherinearnold.github.io"
-baseurl: "/it" # Update this with a general description of your site, this is the default if not overridden by a page
- # the subpath of your site, e.g. "/blog"
- repository               : "it"
+description              : &description "Portfolio accademico di Katherine Arnold"
+url                      : "https://katherinearnold.github.io"
+baseurl                  : "/it"
+repository               : "katherinearnold/it"
+"
 
 
 
