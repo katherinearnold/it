@@ -13,7 +13,6 @@ Attualmente sto studiando lo status fonologico della durata vocalica nel lombard
 <h2>Consonanti doppie in L2</h2>
 <p>
 In collaborazione con il Dr. Mark Amengual e la Dr.ssa Gabriella Notarianni-Burk, sto studiando la produzione di consonanti geminate in italiano come seconda lingua (L2). Analizziamo l'acquisizione sia delle geminate contrastive (lessicali) che di quelle non contrastive (legate al cosiddetto "raddoppiamento sintattico"), esaminando le eventuali differenze nel percorso di acquisizione tra queste due tipologie.
-</p>
 
 <p>
 Inoltre, la mia tesi di laurea triennale ha indagato in che modo l'istruzione linguistica e l'esperienza influenzino la formazione di nuove categorie fonologiche. Si veda <a href="https://katherinearnold.github.io/files/Arnold%20LURC%202025%20Poster.pdf">questo poster</a>.
