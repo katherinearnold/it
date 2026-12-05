@@ -12,11 +12,13 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Katherine Arnold"
 title_separator          : "-"
 name                     : &name "Katherine Arnold"
-description              : &description "Portfolio accademico di Your Name"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://katherinearnold.github.io/it # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
-                                                           # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "it"
+description              : &description "Portfolio accademico di Your Name"  
+url: "https://katherinearnold.github.io"
+baseurl: "/it" # Update this with a general description of your site, this is the default if not overridden by a page
+ # the subpath of your site, e.g. "/blog"
+ repository               : "it"
+
+
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
