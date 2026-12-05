@@ -7,6 +7,7 @@
 # NOTE that only one of the CV options should be selected, the first is for the
 #      Markdown formatted page while the second is generated using JSON.
 
+
 main:
   - title: "Ricerca"
     url: /research/
@@ -17,6 +18,5 @@ main:
   - title: "Informazioni di contatto"
     url: /contactinfo/
 
-   - title: "English"
-     url: "https://katherinearnold.github.io/"
-  
+  - title: "English"
+    url: "https://katherinearnold.github.io/"
