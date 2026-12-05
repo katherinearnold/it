@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Bio"
+title: "Chi sono"
 author_profile: true
 redirect_from: 
   - /about/
