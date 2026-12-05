@@ -8,12 +8,12 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
-  - title: "Research"
-    url: /research/
+  - title: "Ricerca"
+    url: /ricerca/
     
-  - title: "CV"
+  - title: "Curriculum"
     url: /cv/
 
-  - title: "Contact"
+  - title: "Informazioni di contatto"
     url: /contactinfo/
   
