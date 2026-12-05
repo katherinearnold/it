@@ -13,7 +13,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Katherine Arnold"
 title_separator          : "-"
 name                     : &name "Katherine Arnold"
-description              : &description "Portfolio accademico di Katherine Arnold"
+description              : &description "Portfolio studentesco di Katherine Arnold"
 url                      : "https://katherinearnold.github.io"
 baseurl                  : "/it"
 repository               : "katherinearnold/it"
