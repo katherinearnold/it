@@ -8,14 +8,12 @@ redirect_from:
 ---
 
 <p>
-I'm a MA student in the UBC Department of Linguistics. My research focuses on the mental representations of bi/multilinguals, with a particular emphasis on how learning a second language influences speech perception and processing. I am also broadly interested in the sociophonetic landscape of Italian dialetti, and in how prosodic cues interact with phonological contrasts. I hold a BA in Linguistics and a BA Applied Linguistics & Multilingualism from UC Santa Cruz, where I conducted research on bilingual speech perception and production.
-</p>
+Sono una studentessa di laurea magistrale (MA) presso il Dipartimento di Linguistica della UBC. La mia ricerca si concentra sulle rappresentazioni mentali dei soggetti bilingui o plurilingui, con un’attenzione particolare a come l’apprendimento di una seconda lingua influenzi la percezione e l’elaborazione del parlato. Mi interesso inoltre, più in generale, al panorama sociofonetico dei dialetti italiani e alle modalità con cui gli indizi prosodici interagiscono con i contrasti fonologici. Ho conseguito una laurea triennale (BA) in Linguistica e una in Linguistica Applicata e Plurilinguismo (Applied Linguistics and Multilingualism) presso la UC Santa Cruz, dove ho svolto ricerche sulla percezione e la produzione del parlato in contesti bilingui.</p>
 
-<h2>Research Interests</h2>
+<h2>Interessi di ricerca</h2>
 <ul>
-<li>Bi/multilingualism </li>
-<li>Speech perception</li>
-<li>Phonetics and phonology</li>
+<li>Bi/multilinguismo</li>
+<li>Percezione del parlato</li>
+<li>Fonetica e fonologia</li>
 </ul>
-
 
