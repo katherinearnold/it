@@ -7,4 +7,4 @@ redirect_from:
   - /resume
 ---
 
-Puoi vedere il mio curriculum [qui](https://katherinearnold.github.io/files/ArnoldCV_November2026.pdf)
+Puoi vedere il mio curriculum [qui](https://katherinearnold.github.io/files/ArnoldCV_December2026.pdf)
